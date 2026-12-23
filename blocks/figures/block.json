@@ -1,0 +1,23 @@
+{
+	"apiVersion": 3,
+	"name": "behind-the-tax-data/figures",
+	"title": "Key tax figures",
+	"category": "widgets",
+	"textdomain": "behind-the-tax-data",
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		},
+		"attribution": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"editorScript": "behindtaxdata-widgets-editor",
+	"style": "behindtaxdata-widgets",
+	"viewScript": "behindtaxdata-widgets"
+}

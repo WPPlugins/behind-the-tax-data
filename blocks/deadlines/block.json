@@ -1,0 +1,27 @@
+{
+	"apiVersion": 3,
+	"name": "behind-the-tax-data/deadlines",
+	"title": "Tax deadlines",
+	"category": "widgets",
+	"textdomain": "behind-the-tax-data",
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		},
+		"attribution": {
+			"type": "boolean",
+			"default": false
+		},
+		"filer": {
+			"type": "string",
+			"default": "all"
+		}
+	},
+	"editorScript": "behindtaxdata-widgets-editor",
+	"style": "behindtaxdata-widgets",
+	"viewScript": "behindtaxdata-widgets"
+}
